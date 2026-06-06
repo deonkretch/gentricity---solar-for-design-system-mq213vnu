@@ -1,0 +1,40 @@
+{
+  "candidateId": "f86cf22b-25fa-4c4c-8a44-755951146beb",
+  "projectId": "ds-gentricity-solar-for-design-system",
+  "runId": "c648658b-94a4-4b7a-8d63-1edae245a81c",
+  "conversationId": "826dd836-76f9-41c9-8ab8-83966ae169bc",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1780730508687
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7979,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4230,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2578,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8979,
+      "copied": true
+    }
+  ]
+}
